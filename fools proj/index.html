@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Comparator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-controls">
+        <button id="themeToggle">🌙 Mode</button>
+        <button id="langToggle">EN</button>
+    </div>
+
+    <main id="home-page">
+        <header>
+            <h1 id="txt-title">PHONE COMPARATOR</h1>
+            <p id="txt-subtitle">შეადარე სმარტფონები მარტივად</p>
+            <input type="text" id="search" placeholder="მოძებნე ტელეფონი...">
+        </header>
+
+        <div class="grid" id="phoneGrid"></div>
+        <button id="compareBtn" class="floating-btn">შედარება (0)</button>
+    </main>
+
+    <section id="compare-page" class="hidden">
+        <div class="compare-header">
+            <button onclick="window.location.reload()" class="back-btn">← უკან დაბრუნება</button>
+            <h2 id="compare-title-text">მოდელების შედარება</h2>
+        </div>
+        <div id="compareContent"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
